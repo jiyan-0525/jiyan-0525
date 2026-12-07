@@ -74,7 +74,7 @@ $ cat mindset.txt
   **Stack:** Python · Groq · Streamlit  
   **Origin:** Personal
 - **[GoalCoach](https://github.com/jiyan-0525/GoalCoach)** — Adaptive agentic coach for learning Chinese.  
-  **Stack:** React · TypeScript · Python · PydanticAI · FastAPI · Cloud  
+  **Stack:** React · TypeScript · Python · PydanticAI · FastAPI · SQLite · Cloud 
   **Origin:** Arkadia Heilbronn
 - **[Inception · DigitalOcean](https://github.com/jiyan-0525/42core_Inceptions_bonus_DigitalOcean)** — Multi-container WordPress stack with HTTPS, secrets and volumes.  
   **Stack:** Docker · Nginx · MariaDB · Cloud  
