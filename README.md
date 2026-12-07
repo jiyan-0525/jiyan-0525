@@ -69,7 +69,7 @@ $ cat mindset.txt
 
 | Project | What it is | Stack | Origin |
 |---|---|---|---|
-| [ft_transcendence](https://github.com/jiyan-0525/ft_transcendence) | Team-built community platform: accounts, feed, friends, events | React 19 · TypeScript · FastAPI · PostgreSQL · Cloud | 42 Heilbronn |
+| [ft_transcendence](https://github.com/jiyan-0525/ft_transcendence) | Team-built community platform: accounts, feed, friends, events | React · TypeScript · FastAPI · PostgreSQL · Cloud | 42 Heilbronn |
 | [JobPilot](https://github.com/jiyan-0525/JobPilot) | AI career copilot: resume parsing, job matching, interview prep | Python · Groq · Streamlit | Personal |
 | [GoalCoach](https://github.com/jiyan-0525/GoalCoach) | Adaptive agentic coach for learning Chinese | React · TypeScript · Python · PydanticAI · FastAPI · Cloud | Arkadia Heilbronn |
 | [Inception · DigitalOcean](https://github.com/jiyan-0525/42core_Inceptions_bonus_DigitalOcean) | Multi-container WordPress stack with HTTPS, secrets and volumes | Docker · Nginx · MariaDB · Cloud | 42 Heilbronn |
