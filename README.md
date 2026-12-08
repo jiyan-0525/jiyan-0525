@@ -88,8 +88,7 @@ $ cat mindset.txt
 
 <img src="https://www.gitskins.com/api/section/heatmap?username=jiyan-0525&theme=neon&style=aura" width="100%" alt="Contribution activity" />
 
-</div> ---!>
-
+</div> --->
 ---
 
 ## 📫 Get in touch
