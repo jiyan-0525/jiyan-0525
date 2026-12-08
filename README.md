@@ -77,7 +77,7 @@ $ cat mindset.txt
 | [42Core_minishell](https://github.com/jiyan-0525/42Core_minishell) | Unix shell with pipes, redirections and builtins | C | 42 Heilbronn |
 
 ---
-
+<!---
 ## 📊 GitHub stats
 
 <div align="center">
@@ -88,7 +88,7 @@ $ cat mindset.txt
 
 <img src="https://www.gitskins.com/api/section/heatmap?username=jiyan-0525&theme=neon&style=aura" width="100%" alt="Contribution activity" />
 
-</div>
+</div> ---!>
 
 ---
 
