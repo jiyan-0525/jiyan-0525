@@ -89,6 +89,13 @@ $ cat mindset.txt
 <img src="https://www.gitskins.com/api/section/heatmap?username=jiyan-0525&theme=neon&style=aura" width="100%" alt="Contribution activity" />
 
 </div> --->
+
+## 📊 GitHub Stats
+
+<p align="center">
+ <img src="https://github-readme-streak-stats-eight.vercel.app?user=jiyan-0525&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="160"/>
+</p>
+
 ---
 
 ## 📫 Get in touch
