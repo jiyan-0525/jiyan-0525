@@ -1,7 +1,4 @@
 <div align="center">
-
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=jiyan-0525&theme=neon&role=Junior%20AI%20full-stack%20%26%20DevOps%20engineer&location=Heilbronn&v=readme-reference-2" height="150" alt="Jiyan Wang profile banner" />
-
 <br/>
 
 <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1000&color=00FFA3&center=true&vCenter=true&width=700&height=60&lines=Hi+there%2C+I'm+Jiyan+%F0%9F%91%8B;Student+%40+42+Heilbronn;Learning+by+doing" alt="Hi there, I'm Jiyan" /></a>
