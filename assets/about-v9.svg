@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 392" width="860" height="392">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 416" width="860" height="416">
   <style>
     @media (prefers-color-scheme: light) {
       rect[fill="#0d1117"] { fill: #ffffff; }
@@ -14,7 +14,7 @@
       path[fill="#00FFA3"] { fill: #1a7f37; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="859" height="391" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="859" height="415" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
   <rect x="1" y="1" width="858" height="36" rx="11" fill="#161b22"/>
   <rect x="1" y="24" width="858" height="13" fill="#161b22"/>
   <circle cx="20" cy="18" r="5.5" fill="#ff5f56"/>
@@ -22,13 +22,13 @@
   <circle cx="56" cy="18" r="5.5" fill="#27c93f"/>
   <text x="430" y="22" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0.5" fill="#8b949e">about — zsh</text>
 
-  <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="15" fill="#00FFA3">
-    <text x="32" y="68" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>whoami</text>
-    <text x="32" y="92" fill="#e6edf3" xml:space="preserve">Junior DevOps &amp; AI Engineer</text>
-    <text x="32" y="113" fill="#e6edf3" xml:space="preserve">@ 42 Heilbronn</text>
-    <text x="32" y="134" fill="#e6edf3" xml:space="preserve">Building things that ship</text>
-    <text x="32" y="164" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>cat interests.txt</text>
-    <g transform="translate(40,188) scale(0.68) translate(-44,-305)">
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="16" fill="#00FFA3">
+    <text x="28" y="72" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>whoami</text>
+    <text x="28" y="98" fill="#e6edf3" xml:space="preserve">Junior DevOps &amp; AI Engineer</text>
+    <text x="28" y="120" fill="#e6edf3" xml:space="preserve">@ 42 Heilbronn</text>
+    <text x="28" y="142" fill="#e6edf3" xml:space="preserve">Building things that ship</text>
+    <text x="28" y="174" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>cat interests.txt</text>
+    <g transform="translate(36,200) scale(0.72) translate(-44,-305)">
       <g fill="#4cc9f0">
         <circle cx="40" cy="300" r="6"/>
         <circle cx="48" cy="296" r="8"/>
@@ -36,38 +36,38 @@
         <rect x="40" y="300" width="16" height="7" rx="3"/>
       </g>
     </g>
-    <text x="60" y="188" fill="#e6edf3" xml:space="preserve">Cloud &amp; CI/CD</text>
-    <g transform="translate(40,212) scale(0.68) translate(-44,-271)">
+    <text x="56" y="200" fill="#e6edf3" xml:space="preserve">Cloud &amp; CI/CD</text>
+    <g transform="translate(36,226) scale(0.72) translate(-44,-271)">
       <ellipse cx="44" cy="264" rx="9" ry="11" fill="#1f2937" stroke="#e6edf3" stroke-width="1.5"/>
       <ellipse cx="44" cy="267" rx="5.5" ry="7.5" fill="#e6edf3"/>
       <circle cx="41" cy="258" r="1.6" fill="#0d1117"/>
       <circle cx="47" cy="258" r="1.6" fill="#0d1117"/>
       <path d="M40 267 L48 267 L44 272 Z" fill="#ffbd2e"/>
     </g>
-    <text x="60" y="212" fill="#e6edf3" xml:space="preserve">Linux &amp; terminal lover</text>
-    <g transform="translate(40,236) scale(0.68) translate(-44,-339)">
+    <text x="56" y="226" fill="#e6edf3" xml:space="preserve">Linux &amp; terminal lover</text>
+    <g transform="translate(36,252) scale(0.72) translate(-44,-339)">
       <line x1="44" y1="326" x2="44" y2="321" stroke="#ff8fb1" stroke-width="2"/>
       <circle cx="44" cy="320" r="2" fill="#ff8fb1"/>
       <rect x="36" y="326" width="16" height="13" rx="3" fill="#ff8fb1"/>
       <circle cx="41" cy="332" r="1.8" fill="#0d1117"/>
       <circle cx="47" cy="332" r="1.8" fill="#0d1117"/>
     </g>
-    <text x="60" y="236" fill="#e6edf3" xml:space="preserve">AI with Python &amp; Go</text>
-    <text x="32" y="272" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>cat mindset.txt</text>
-    <g transform="translate(40,296) scale(0.68) translate(-44,-433)">
+    <text x="56" y="252" fill="#e6edf3" xml:space="preserve">AI with Python &amp; Go</text>
+    <text x="28" y="290" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>cat mindset.txt</text>
+    <g transform="translate(36,316) scale(0.72) translate(-44,-433)">
       <g fill="#00FFA3">
         <line x1="44" y1="438" x2="44" y2="422" stroke="#00FFA3" stroke-width="2"/>
         <path d="M44 425 C 36 425 35 416 40 413 C 44 417 44 422 44 425 Z"/>
         <path d="M44 421 C 46 411 54 409 57 412 C 55 420 50 424 44 421 Z"/>
       </g>
     </g>
-    <text x="60" y="296" fill="#e6edf3" xml:space="preserve">Always learning,</text>
-    <text x="60" y="316" fill="#e6edf3" xml:space="preserve">always building</text>
-    <g transform="translate(40,340) scale(0.68) translate(-44,-467)">
+    <text x="56" y="316" fill="#e6edf3" xml:space="preserve">Always learning,</text>
+    <text x="56" y="336" fill="#e6edf3" xml:space="preserve">always building</text>
+    <g transform="translate(36,362) scale(0.72) translate(-44,-467)">
       <path d="M44 476 C 38 468 36 463 36 458 A 8 8 0 1 1 52 458 C 52 463 50 468 44 476 Z" fill="#c084fc"/>
       <circle cx="44" cy="457" r="3" fill="#0d1117"/>
     </g>
-    <text x="60" y="340" fill="#e6edf3" xml:space="preserve">Heilbronn, Germany</text>
-    <text x="32" y="374" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan><tspan>_</tspan></text>
+    <text x="56" y="362" fill="#e6edf3" xml:space="preserve">Heilbronn, Germany</text>
+    <text x="28" y="398" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan><tspan>_</tspan></text>
   </g>
 </svg>

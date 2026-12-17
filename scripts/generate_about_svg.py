@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate assets/about-v8.svg from about.txt.
+"""Generate assets/about-v9.svg from about.txt.
 
 Edit about.txt, then run:
     python3 scripts/generate_about_svg.py
@@ -10,16 +10,16 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
 INPUT_PATH = ROOT / "about.txt"
-OUTPUT_PATH = ROOT / "assets" / "about-v8.svg"
+OUTPUT_PATH = ROOT / "assets" / "about-v9.svg"
 
 TITLE = "about — zsh"
 MIN_WIDTH = 860
-FONT_SIZE = 15
-CHAR_WIDTH = 9.2  # approx width per monospace char at 15px
-ICON_SCALE = 0.68
-TEXT_X = 32
-ICON_X = 40
-ICON_TEXT_X = 60
+FONT_SIZE = 16
+CHAR_WIDTH = 9.8  # approx width per monospace char at 16px
+ICON_SCALE = 0.72
+TEXT_X = 28
+ICON_X = 36
+ICON_TEXT_X = 56
 FONT_FAMILY = (
     "'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, "
     "'Cascadia Code', Menlo, Monaco, Consolas, monospace"
@@ -89,7 +89,7 @@ def render_svg(text: str) -> str:
     raw_lines = text.strip("\n").splitlines()
     elements: list[str] = []
 
-    y = 68
+    y = 72
     prev_kind: str | None = None  # "cmd", "text", "icon", or None
     pending_gap = False
     max_x = MIN_WIDTH
@@ -103,16 +103,16 @@ def render_svg(text: str) -> str:
 
         if prev_kind is not None:
             if pending_gap:
-                y += 36 if prev_kind in ("icon", "icon_cont") else 30
+                y += 38 if prev_kind in ("icon", "icon_cont") else 32
                 pending_gap = False
             elif prev_kind == "cmd":
-                y += 24
+                y += 26
             elif prev_kind == "icon" and line[:1].isspace():
                 y += 20
             elif prev_kind in ("icon", "icon_cont"):
-                y += 24
+                y += 26
             else:
-                y += 21
+                y += 22
 
         if line.startswith("$ "):
             cmd = escape(line[2:])
@@ -152,7 +152,7 @@ def render_svg(text: str) -> str:
 
     # Trailing shell prompt
     if prev_kind is not None:
-        y += 34 if prev_kind in ("icon", "icon_cont") else 28
+        y += 36 if prev_kind in ("icon", "icon_cont") else 30
     elements.append(
         f'    <text x="{TEXT_X}" y="{y}" font-weight="600" xml:space="preserve">'
         f'<tspan fill="#8b949e" font-weight="400">$ </tspan><tspan>_</tspan></text>'
