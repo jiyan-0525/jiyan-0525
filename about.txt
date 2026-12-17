@@ -1,6 +1,7 @@
 $ whoami
-Student @ 42 Heilbronn
-Learning by building
+Junior DevOps & AI Engineer
+@ 42 Heilbronn
+Building things that ship
 
 $ cat interests.txt
 ☁️ Cloud & CI/CD

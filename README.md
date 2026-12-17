@@ -1,7 +1,7 @@
 <div align="center">
 <br/>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1000&color=00FFA3&center=true&vCenter=true&width=700&height=60&lines=Hi+there%2C+I'm+Jiyan+%F0%9F%91%8B;Student+%40+42+Heilbronn;Learning+by+doing" alt="Hi there, I'm Jiyan" /></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=28&pause=1000&color=00FFA3&center=true&vCenter=true&width=700&height=60&lines=Hi+there%2C+I'm+Jiyan+%F0%9F%91%8B;Junior+DevOps+%26+AI+Engineer;Building+cloud+%26+AI+with+Python+%26+Go" alt="Hi there, I'm Jiyan" /></a>
 
 <br/>
 
@@ -15,7 +15,7 @@
 ## 👩‍💻 About me
 
  <p align="center">
-  <img src="assets/about-v8.svg" width="55%" alt="Terminal window: whoami — Student at 42 Heilbronn, Learning by building. Interests: Cloud &amp; CI/CD, Linux &amp; terminal lover, AI with Python &amp; Go. Mindset: Always learning, always building. Heilbronn, Germany." />
+  <img src="assets/about-v8.svg" width="55%" alt="Terminal window: whoami — Junior DevOps &amp; AI Engineer at 42 Heilbronn, Building things that ship. Interests: Cloud &amp; CI/CD, Linux &amp; terminal lover, AI with Python &amp; Go. Mindset: Always learning, always building. Heilbronn, Germany." />
 </p>
 
 <!-- Text version of the terminal image above. If the image gets stale, delete the <p> image block and keep this text. -->
