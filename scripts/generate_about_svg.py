@@ -13,9 +13,9 @@ INPUT_PATH = ROOT / "about.txt"
 OUTPUT_PATH = ROOT / "assets" / "about-v8.svg"
 
 TITLE = "about — zsh"
-MIN_WIDTH = 520
-FONT_SIZE = 26
-CHAR_WIDTH = 16.0  # approx width per monospace char at 26px
+MIN_WIDTH = 480
+FONT_SIZE = 22
+CHAR_WIDTH = 13.5  # approx width per monospace char at 22px
 FONT_FAMILY = (
     "'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, "
     "'Cascadia Code', Menlo, Monaco, Consolas, monospace"
@@ -24,7 +24,7 @@ FONT_FAMILY = (
 # Custom vector icons (reference baseline y -> SVG markup)
 ICONS: dict[str, tuple[int, str]] = {
     "🐧": (
-        274,
+        271,
         """      <ellipse cx="44" cy="264" rx="9" ry="11" fill="#1f2937" stroke="#e6edf3" stroke-width="1.5"/>
       <ellipse cx="44" cy="267" rx="5.5" ry="7.5" fill="#e6edf3"/>
       <circle cx="41" cy="258" r="1.6" fill="#0d1117"/>
@@ -32,7 +32,7 @@ ICONS: dict[str, tuple[int, str]] = {
       <path d="M40 267 L48 267 L44 272 Z" fill="#ffbd2e"/>""",
     ),
     "☁️": (
-        308,
+        305,
         """      <g fill="#4cc9f0">
         <circle cx="40" cy="300" r="6"/>
         <circle cx="48" cy="296" r="8"/>
@@ -41,7 +41,7 @@ ICONS: dict[str, tuple[int, str]] = {
       </g>""",
     ),
     "☁": (
-        308,
+        305,
         """      <g fill="#4cc9f0">
         <circle cx="40" cy="300" r="6"/>
         <circle cx="48" cy="296" r="8"/>
@@ -50,7 +50,7 @@ ICONS: dict[str, tuple[int, str]] = {
       </g>""",
     ),
     "🤖": (
-        342,
+        339,
         """      <line x1="44" y1="326" x2="44" y2="321" stroke="#ff8fb1" stroke-width="2"/>
       <circle cx="44" cy="320" r="2" fill="#ff8fb1"/>
       <rect x="36" y="326" width="16" height="13" rx="3" fill="#ff8fb1"/>
@@ -58,7 +58,7 @@ ICONS: dict[str, tuple[int, str]] = {
       <circle cx="47" cy="332" r="1.8" fill="#0d1117"/>""",
     ),
     "🌱": (
-        436,
+        433,
         """      <g fill="#00FFA3">
         <line x1="44" y1="438" x2="44" y2="422" stroke="#00FFA3" stroke-width="2"/>
         <path d="M44 425 C 36 425 35 416 40 413 C 44 417 44 422 44 425 Z"/>
@@ -66,7 +66,7 @@ ICONS: dict[str, tuple[int, str]] = {
       </g>""",
     ),
     "📍": (
-        470,
+        467,
         """      <path d="M44 476 C 38 468 36 463 36 458 A 8 8 0 1 1 52 458 C 52 463 50 468 44 476 Z" fill="#c084fc"/>
       <circle cx="44" cy="457" r="3" fill="#0d1117"/>""",
     ),
@@ -85,7 +85,7 @@ def render_svg(text: str) -> str:
     raw_lines = text.strip("\n").splitlines()
     elements: list[str] = []
 
-    y = 102
+    y = 94
     prev_kind: str | None = None  # "cmd", "text", "icon", or None
     pending_gap = False
     max_x = MIN_WIDTH
@@ -99,16 +99,16 @@ def render_svg(text: str) -> str:
 
         if prev_kind is not None:
             if pending_gap:
-                y += 62 if prev_kind in ("icon", "icon_cont") else 52
+                y += 54 if prev_kind in ("icon", "icon_cont") else 46
                 pending_gap = False
             elif prev_kind == "cmd":
-                y += 40
-            elif prev_kind == "icon" and line[:1].isspace():
-                y += 32
-            elif prev_kind in ("icon", "icon_cont"):
-                y += 38
-            else:
                 y += 34
+            elif prev_kind == "icon" and line[:1].isspace():
+                y += 28
+            elif prev_kind in ("icon", "icon_cont"):
+                y += 34
+            else:
+                y += 30
 
         if line.startswith("$ "):
             cmd = escape(line[2:])
@@ -147,7 +147,7 @@ def render_svg(text: str) -> str:
 
     # Trailing shell prompt
     if prev_kind is not None:
-        y += 60 if prev_kind in ("icon", "icon_cont") else 50
+        y += 52 if prev_kind in ("icon", "icon_cont") else 44
     elements.append(
         f'    <text x="34" y="{y}" font-weight="600" xml:space="preserve">'
         f'<tspan fill="#8b949e" font-weight="400">$ </tspan><tspan>_</tspan></text>'

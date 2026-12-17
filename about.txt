@@ -4,7 +4,7 @@ Learning by building
 
 $ cat interests.txt
 ☁️ Cloud & CI/CD
-🐧 Linux & terminal
+🐧 Linux & terminal lover
 🤖 AI with Python & Go
 
 $ cat mindset.txt
