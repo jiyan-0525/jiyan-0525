@@ -15,8 +15,7 @@
 ## 👩‍💻 About me
 
  <p align="center">
-  <img src="assets/about-v8.svg" width="70%" alt="Terminal window: whoami — student at 42 Heilbronn,
-  learning by building. Interests: Linux and terminal, CI/CD and the cloud, exploring AI with Python. Mindset: always learning, always building. Based in Heilbronn, Germany." />
+  <img src="assets/about-v8.svg" width="70%" alt="Terminal window: whoami — Student at 42 Heilbronn, Learning by building. Interests: Cloud &amp; CI/CD, Linux &amp; terminal, AI with Python &amp; Go. Mindset: Always learning, always building. Heilbronn, Germany." />
 </p>
 
 <!-- Text version of the terminal image above. If the image gets stale, delete the <p> image block and keep this text. -->

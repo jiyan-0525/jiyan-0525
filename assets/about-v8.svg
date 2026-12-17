@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 546" width="600" height="546">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 598" width="520" height="598">
   <style>
     @media (prefers-color-scheme: light) {
       rect[fill="#0d1117"] { fill: #ffffff; }
       rect[fill="#161b22"] { fill: #f6f8fa; }
+      rect[stroke="#30363d"] { stroke: #d0d7de; }
       text[fill="#e6edf3"] { fill: #24292f; }
       text[fill="#8b949e"] { fill: #57606a; }
       text[fill="#00FFA3"] { fill: #1a7f37; }
@@ -13,20 +14,20 @@
       path[fill="#00FFA3"] { fill: #1a7f37; }
     }
   </style>
-  <rect width="600" height="546" rx="14" fill="#0d1117"/>
-  <rect width="600" height="44" rx="14" fill="#161b22"/>
-  <rect y="30" width="600" height="14" fill="#161b22"/>
-  <circle cx="26" cy="22" r="7" fill="#ff5f56"/>
-  <circle cx="50" cy="22" r="7" fill="#ffbd2e"/>
-  <circle cx="74" cy="22" r="7" fill="#27c93f"/>
-  <text x="300" y="28" text-anchor="middle" font-family="monospace" font-size="16" fill="#8b949e">about — zsh</text>
+  <rect x="0.5" y="0.5" width="519" height="597" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="518" height="44" rx="13" fill="#161b22"/>
+  <rect x="1" y="30" width="518" height="15" fill="#161b22"/>
+  <circle cx="26" cy="23" r="7" fill="#ff5f56"/>
+  <circle cx="50" cy="23" r="7" fill="#ffbd2e"/>
+  <circle cx="74" cy="23" r="7" fill="#27c93f"/>
+  <text x="260" y="28" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="500" letter-spacing="0.5" fill="#8b949e">about — zsh</text>
 
-  <g font-family="monospace" font-size="24" fill="#00FFA3">
-    <text x="32" y="98"><tspan fill="#8b949e">$ </tspan>whoami</text>
-    <text x="32" y="134" fill="#e6edf3">student @ 42 Heilbronn,</text>
-    <text x="32" y="164" fill="#e6edf3">learning by building</text>
-    <text x="32" y="212"><tspan fill="#8b949e">$ </tspan>cat interests.txt</text>
-    <g transform="translate(0,-58)">
+  <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="26" fill="#00FFA3">
+    <text x="34" y="102" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>whoami</text>
+    <text x="34" y="142" fill="#e6edf3" xml:space="preserve">Student @ 42 Heilbronn</text>
+    <text x="34" y="176" fill="#e6edf3" xml:space="preserve">Learning by building</text>
+    <text x="34" y="228" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>cat interests.txt</text>
+    <g transform="translate(2,-40)">
       <g fill="#4cc9f0">
         <circle cx="40" cy="300" r="6"/>
         <circle cx="48" cy="296" r="8"/>
@@ -34,38 +35,38 @@
         <rect x="40" y="300" width="16" height="7" rx="3"/>
       </g>
     </g>
-    <text x="68" y="248" fill="#e6edf3">CI/CD &amp; the cloud</text>
-    <g transform="translate(0,10)">
+    <text x="72" y="268" fill="#e6edf3" xml:space="preserve">Cloud &amp; CI/CD</text>
+    <g transform="translate(2,32)">
       <ellipse cx="44" cy="264" rx="9" ry="11" fill="#1f2937" stroke="#e6edf3" stroke-width="1.5"/>
       <ellipse cx="44" cy="267" rx="5.5" ry="7.5" fill="#e6edf3"/>
       <circle cx="41" cy="258" r="1.6" fill="#0d1117"/>
       <circle cx="47" cy="258" r="1.6" fill="#0d1117"/>
       <path d="M40 267 L48 267 L44 272 Z" fill="#ffbd2e"/>
     </g>
-    <text x="68" y="282" fill="#e6edf3">Linux &amp; terminal lover</text>
-    <g transform="translate(0,-24)">
+    <text x="72" y="306" fill="#e6edf3" xml:space="preserve">Linux &amp; terminal</text>
+    <g transform="translate(2,2)">
       <line x1="44" y1="326" x2="44" y2="321" stroke="#ff8fb1" stroke-width="2"/>
       <circle cx="44" cy="320" r="2" fill="#ff8fb1"/>
       <rect x="36" y="326" width="16" height="13" rx="3" fill="#ff8fb1"/>
       <circle cx="41" cy="332" r="1.8" fill="#0d1117"/>
       <circle cx="47" cy="332" r="1.8" fill="#0d1117"/>
     </g>
-    <text x="68" y="316" fill="#e6edf3">Exploring AI (Python &amp; Go)</text>
-    <text x="32" y="374"><tspan fill="#8b949e">$ </tspan>cat mindset.txt</text>
-    <g transform="translate(0,-24)">
+    <text x="72" y="344" fill="#e6edf3" xml:space="preserve">AI with Python &amp; Go</text>
+    <text x="34" y="406" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>cat mindset.txt</text>
+    <g transform="translate(2,10)">
       <g fill="#00FFA3">
         <line x1="44" y1="438" x2="44" y2="422" stroke="#00FFA3" stroke-width="2"/>
         <path d="M44 425 C 36 425 35 416 40 413 C 44 417 44 422 44 425 Z"/>
         <path d="M44 421 C 46 411 54 409 57 412 C 55 420 50 424 44 421 Z"/>
       </g>
     </g>
-    <text x="68" y="410" fill="#e6edf3">Always learning,</text>
-    <text x="32" y="444" fill="#e6edf3">   always building</text>
-    <g transform="translate(0,6)">
+    <text x="72" y="446" fill="#e6edf3" xml:space="preserve">Always learning,</text>
+    <text x="72" y="478" fill="#e6edf3" xml:space="preserve">always building</text>
+    <g transform="translate(2,46)">
       <path d="M44 476 C 38 468 36 463 36 458 A 8 8 0 1 1 52 458 C 52 463 50 468 44 476 Z" fill="#c084fc"/>
       <circle cx="44" cy="457" r="3" fill="#0d1117"/>
     </g>
-    <text x="68" y="474" fill="#e6edf3">Heilbronn, Germany</text>
-    <text x="32" y="532"><tspan fill="#8b949e">$ </tspan><tspan>_</tspan></text>
+    <text x="72" y="516" fill="#e6edf3" xml:space="preserve">Heilbronn, Germany</text>
+    <text x="34" y="576" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan><tspan>_</tspan></text>
   </g>
 </svg>

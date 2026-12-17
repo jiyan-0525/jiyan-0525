@@ -1,11 +1,11 @@
 $ whoami
-student @ 42 Heilbronn,
-learning by building
+Student @ 42 Heilbronn
+Learning by building
 
 $ cat interests.txt
-☁️ CI/CD & the cloud
-🐧 Linux & terminal lover
-🤖 Exploring AI (Python & Go)
+☁️ Cloud & CI/CD
+🐧 Linux & terminal
+🤖 AI with Python & Go
 
 $ cat mindset.txt
 🌱 Always learning,
