@@ -15,7 +15,7 @@
 ## 👩‍💻 About me
 
  <p align="center">
-  <img src="assets/about-v8.svg" width="55%" alt="Terminal window: whoami — Junior DevOps &amp; AI Engineer at 42 Heilbronn, Building things that ship. Interests: Cloud &amp; CI/CD, Linux &amp; terminal lover, AI with Python &amp; Go. Mindset: Always learning, always building. Heilbronn, Germany." />
+  <img src="assets/about-v8.svg" width="400" alt="Terminal window: whoami — Junior DevOps &amp; AI Engineer at 42 Heilbronn, Building things that ship. Interests: Cloud &amp; CI/CD, Linux &amp; terminal lover, AI with Python &amp; Go. Mindset: Always learning, always building. Heilbronn, Germany." />
 </p>
 
 <!-- Text version of the terminal image above. If the image gets stale, delete the <p> image block and keep this text. -->

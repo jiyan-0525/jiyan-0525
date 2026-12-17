@@ -13,9 +13,13 @@ INPUT_PATH = ROOT / "about.txt"
 OUTPUT_PATH = ROOT / "assets" / "about-v8.svg"
 
 TITLE = "about — zsh"
-MIN_WIDTH = 480
-FONT_SIZE = 22
-CHAR_WIDTH = 13.5  # approx width per monospace char at 22px
+MIN_WIDTH = 400
+FONT_SIZE = 16
+CHAR_WIDTH = 9.8  # approx width per monospace char at 16px
+ICON_SCALE = 0.72
+TEXT_X = 28
+ICON_X = 36
+ICON_TEXT_X = 56
 FONT_FAMILY = (
     "'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, "
     "'Cascadia Code', Menlo, Monaco, Consolas, monospace"
@@ -85,7 +89,7 @@ def render_svg(text: str) -> str:
     raw_lines = text.strip("\n").splitlines()
     elements: list[str] = []
 
-    y = 94
+    y = 72
     prev_kind: str | None = None  # "cmd", "text", "icon", or None
     pending_gap = False
     max_x = MIN_WIDTH
@@ -99,62 +103,63 @@ def render_svg(text: str) -> str:
 
         if prev_kind is not None:
             if pending_gap:
-                y += 54 if prev_kind in ("icon", "icon_cont") else 46
+                y += 38 if prev_kind in ("icon", "icon_cont") else 32
                 pending_gap = False
             elif prev_kind == "cmd":
-                y += 34
+                y += 26
             elif prev_kind == "icon" and line[:1].isspace():
-                y += 28
+                y += 20
             elif prev_kind in ("icon", "icon_cont"):
-                y += 34
+                y += 26
             else:
-                y += 30
+                y += 22
 
         if line.startswith("$ "):
             cmd = escape(line[2:])
             elements.append(
-                f'    <text x="34" y="{y}" font-weight="600" xml:space="preserve">'
+                f'    <text x="{TEXT_X}" y="{y}" font-weight="600" xml:space="preserve">'
                 f'<tspan fill="#8b949e" font-weight="400">$ </tspan>{cmd}</text>'
             )
-            max_x = max(max_x, int(34 + len(line) * CHAR_WIDTH + 34))
+            max_x = max(max_x, int(TEXT_X + len(line) * CHAR_WIDTH + TEXT_X))
             prev_kind = "cmd"
         elif prev_kind in ("icon", "icon_cont") and line[:1].isspace():
             cont = line.lstrip()
             elements.append(
-                f'    <text x="72" y="{y}" fill="#e6edf3" xml:space="preserve">{escape(cont)}</text>'
+                f'    <text x="{ICON_TEXT_X}" y="{y}" fill="#e6edf3" xml:space="preserve">{escape(cont)}</text>'
             )
-            max_x = max(max_x, int(72 + len(cont) * CHAR_WIDTH + 34))
+            max_x = max(max_x, int(ICON_TEXT_X + len(cont) * CHAR_WIDTH + TEXT_X))
             prev_kind = "icon_cont"
         else:
             icon, rest = split_icon(line)
             if icon is not None:
                 ref_y, icon_svg = ICONS[icon]
-                dy = y - ref_y
-                elements.append(f'    <g transform="translate(2,{dy})">')
+                elements.append(
+                    f'    <g transform="translate({ICON_X},{y}) scale({ICON_SCALE}) translate(-44,-{ref_y})">'
+                )
                 elements.append(icon_svg)
                 elements.append("    </g>")
                 elements.append(
-                    f'    <text x="72" y="{y}" fill="#e6edf3" xml:space="preserve">{escape(rest)}</text>'
+                    f'    <text x="{ICON_TEXT_X}" y="{y}" fill="#e6edf3" xml:space="preserve">{escape(rest)}</text>'
                 )
-                max_x = max(max_x, int(72 + len(rest) * CHAR_WIDTH + 34))
+                max_x = max(max_x, int(ICON_TEXT_X + len(rest) * CHAR_WIDTH + TEXT_X))
                 prev_kind = "icon"
             else:
                 elements.append(
-                    f'    <text x="34" y="{y}" fill="#e6edf3" xml:space="preserve">{escape(line)}</text>'
+                    f'    <text x="{TEXT_X}" y="{y}" fill="#e6edf3" xml:space="preserve">{escape(line)}</text>'
                 )
-                max_x = max(max_x, int(34 + len(line) * CHAR_WIDTH + 34))
+                max_x = max(max_x, int(TEXT_X + len(line) * CHAR_WIDTH + TEXT_X))
                 prev_kind = "text"
 
     # Trailing shell prompt
     if prev_kind is not None:
-        y += 52 if prev_kind in ("icon", "icon_cont") else 44
+        y += 36 if prev_kind in ("icon", "icon_cont") else 30
     elements.append(
-        f'    <text x="34" y="{y}" font-weight="600" xml:space="preserve">'
+        f'    <text x="{TEXT_X}" y="{y}" font-weight="600" xml:space="preserve">'
         f'<tspan fill="#8b949e" font-weight="400">$ </tspan><tspan>_</tspan></text>'
     )
 
     width = max_x
-    height = y + 22
+    height = y + 18
     title_x = width // 2
     body = "\n".join(elements)
 
@@ -174,13 +179,13 @@ def render_svg(text: str) -> str:
       path[fill="#00FFA3"] {{ fill: #1a7f37; }}
     }}
   </style>
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
-  <rect x="1" y="1" width="{width - 2}" height="44" rx="13" fill="#161b22"/>
-  <rect x="1" y="30" width="{width - 2}" height="15" fill="#161b22"/>
-  <circle cx="26" cy="23" r="7" fill="#ff5f56"/>
-  <circle cx="50" cy="23" r="7" fill="#ffbd2e"/>
-  <circle cx="74" cy="23" r="7" fill="#27c93f"/>
-  <text x="{title_x}" y="28" text-anchor="middle" font-family="{FONT_FAMILY}" font-size="15" font-weight="500" letter-spacing="0.5" fill="#8b949e">{escape(TITLE)}</text>
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <rect x="1" y="1" width="{width - 2}" height="36" rx="11" fill="#161b22"/>
+  <rect x="1" y="24" width="{width - 2}" height="13" fill="#161b22"/>
+  <circle cx="20" cy="18" r="5.5" fill="#ff5f56"/>
+  <circle cx="38" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="56" cy="18" r="5.5" fill="#27c93f"/>
+  <text x="{title_x}" y="22" text-anchor="middle" font-family="{FONT_FAMILY}" font-size="13" font-weight="500" letter-spacing="0.5" fill="#8b949e">{escape(TITLE)}</text>
 
   <g font-family="{FONT_FAMILY}" font-size="{FONT_SIZE}" fill="#00FFA3">
 {body}
