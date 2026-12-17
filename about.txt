@@ -1,0 +1,13 @@
+$ whoami
+student @ 42 Heilbronn,
+learning by building
+
+$ cat interests.txt
+☁️ CI/CD & the cloud
+🐧 Linux & terminal lover
+🤖 Exploring AI (Python & Go)
+
+$ cat mindset.txt
+🌱 Always learning,
+   always building
+📍 Heilbronn, Germany
