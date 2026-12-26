@@ -1,6 +1,5 @@
 $ whoami
-Junior Fullstack AI Engineer
-@ 42 Heilbronn
+Student @ 42 Heilbronn
 Building things that ship
 
 $ cat interests.txt
