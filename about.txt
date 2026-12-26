@@ -1,5 +1,5 @@
 $ whoami
-Junior DevOps & AI Engineer
+Junior Fullstack AI Engineer
 @ 42 Heilbronn
 Building things that ship
 

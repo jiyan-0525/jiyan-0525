@@ -24,7 +24,7 @@
 
   <g font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, 'Cascadia Code', Menlo, Monaco, Consolas, monospace" font-size="16" fill="#00FFA3">
     <text x="28" y="72" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>whoami</text>
-    <text x="28" y="98" fill="#e6edf3" xml:space="preserve">Junior DevOps &amp; AI Engineer</text>
+    <text x="28" y="98" fill="#e6edf3" xml:space="preserve">Junior Fullstack AI Engineer</text>
     <text x="28" y="120" fill="#e6edf3" xml:space="preserve">@ 42 Heilbronn</text>
     <text x="28" y="142" fill="#e6edf3" xml:space="preserve">Building things that ship</text>
     <text x="28" y="174" font-weight="600" xml:space="preserve"><tspan fill="#8b949e" font-weight="400">$ </tspan>cat interests.txt</text>
